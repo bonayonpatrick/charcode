@@ -318,7 +318,7 @@
   <main>
     <section class="hero">
       <h1>Turn text into <span class="grad">one giant number</span></h1>
-      <p>Type anything and watch it become an exact integer — or paste a number to get the text back. Instant, private, no sign-up.</p>
+      <p>Type anything and watch it become an exact integer — or paste a number to get the text back.</p>
     </section>
 
     <section class="card" aria-label="Converter">
@@ -361,21 +361,6 @@
         </button>
       </div>
     </section>
-
-    <div class="how">
-      <details>
-        <summary>How does it work?</summary>
-        <div class="how-body">
-          <p>Every ASCII character has a code from <code>0</code> to <code>127</code>. charcode treats each code as a single digit in a <b>base-128</b> number, so <code>"hi"</code> becomes <code>104 × 128 + 105 = 13417</code>.</p>
-          <p>Decoding simply reverses the process. Numbers can be arbitrarily large — the math uses exact big integers, so nothing is ever rounded.</p>
-          <ul>
-            <li>ASCII only (letters, digits, punctuation, spaces, newlines).</li>
-            <li>Leading NUL characters (<code>\x00</code>) can't be preserved — leading zeros vanish in a number.</li>
-            <li>This is <b>not encryption</b> — anyone can decode it.</li>
-          </ul>
-        </div>
-      </details>
-    </div>
   </main>
 
   <div class="toast" id="toast" role="status"></div>
